@@ -1,0 +1,39 @@
+.header{
+    height: 200px;
+    background-color: rgb(8, 75, 177);
+}
+.anh1{
+        max-width: 100%;
+    height: auto;
+
+}
+ .multimedia {
+      background-color: #0e9eb8;
+      color: white;
+      padding: 20px;
+      border-radius: 8px;
+    }
+
+    .anhchu1 img {
+      border-radius: 6px;
+      width: 100%;
+      height: 180px;
+    
+    }
+
+    .anhchu1 h6 {
+      margin-top: 10px;
+      color: white;
+    }
+
+    .anhchu1 p {
+      font-size: 14px;
+      color: #dcdcdc;
+    }
+
+    .tab-menu a {
+      color: white;
+      margin-right: 20px;
+      text-decoration: none;
+      font-weight: 600;
+    }
